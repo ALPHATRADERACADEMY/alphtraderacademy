@@ -33,7 +33,7 @@ const course = {
 };
 
 /** Video shown on the welcome page. Replace `null` with a video item when it is ready. */
-const welcomeVideo: VideoItem | null = null;
+const welcomeVideo = null as VideoItem | null;
 
 const studentVideos: VideoItem[] = [
   { src: studentVideo1.url, poster: studentVideo1Poster, width: 360, height: 640 },
