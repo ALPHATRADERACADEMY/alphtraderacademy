@@ -1,14 +1,34 @@
-# Welcome to your Lovable project
+# ALPHTRADERACADEMY
+
+این وب‌سایت را به‌عنوان مرجع طراحی بررسی کن:
+
+[https://mahdibandari.com/]
+
+از این وب‌سایت برای الگوبرداری از موارد زیر استفاده کن:
+
+- ساختار صفحات و نحوه تقسیم‌بندی بخش‌ها
+- طراحی منوها و دکمه‌ها
+- نحوه نمایش تصاویر و ویدئوها
+- چیدمان کارت‌ها و بخش‌های آموزشی
+- ترکیب رنگ‌ها و سبک بصری
+- نحوه نمایش محتوا در موبایل و کامپیوتر
+- تجربه کاربری و مسیر حرکت بازدیدکننده بین صفحات
+
+اما محتوای سایت، نام برند، متن‌ها، تصاویر و ساختار اختصاصی آلفا تریدر آکادمی باید مطابق دستوراتی باشد که در این پروژه ارائه کرده‌ام.
+
+از طراحی مرجع الهام بگیر، نه اینکه محتوای آن را کپی کنی یا ساختار اختصاصی پروژه مرا تغییر بدهی. اگر بخشی از طراحی مرجع با ساختار تعیین‌شده پروژه من تضاد داشت، دستورهای پروژه من اولویت دارند.
 
 This project was built with [Lovable](https://lovable.dev).
 
+**Live app**: https://alphtraderacademy.lovable.app
+
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/e2159b47-a8ec-48f0-a2ea-cd78001bb35f).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +40,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
