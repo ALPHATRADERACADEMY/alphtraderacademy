@@ -10,33 +10,181 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ArticlesIndexRouteImport } from './routes/articles.index'
+import { Route as ArticlesSlugRouteImport } from './routes/articles.$slug'
+import { Route as LearningPathsIndexRouteImport } from './routes/learning-paths.index'
+import { Route as LearningPathsAlphaVipRouteImport } from './routes/learning-paths.alpha-vip'
+import { Route as LearningPathsOtherCoursesRouteImport } from './routes/learning-paths.other-courses'
+import { Route as LearningPathsSelfStudyRouteImport } from './routes/learning-paths.self-study'
+import { Route as VipCourseIndexRouteImport } from './routes/vip-course.index'
+import { Route as VipCourseBenefitsRouteImport } from './routes/vip-course.benefits'
+import { Route as VipCourseQuestionsRouteImport } from './routes/vip-course.questions'
+import { Route as VipCourseStudentsRouteImport } from './routes/vip-course.students'
+import { Route as VipCourseWelcomeRouteImport } from './routes/vip-course.welcome'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ArticlesIndexRoute = ArticlesIndexRouteImport.update({
+  id: '/articles/',
+  path: '/articles/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArticlesSlugRoute = ArticlesSlugRouteImport.update({
+  id: '/articles/$slug',
+  path: '/articles/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LearningPathsIndexRoute = LearningPathsIndexRouteImport.update({
+  id: '/learning-paths/',
+  path: '/learning-paths/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LearningPathsAlphaVipRoute = LearningPathsAlphaVipRouteImport.update({
+  id: '/learning-paths/alpha-vip',
+  path: '/learning-paths/alpha-vip',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LearningPathsOtherCoursesRoute =
+  LearningPathsOtherCoursesRouteImport.update({
+    id: '/learning-paths/other-courses',
+    path: '/learning-paths/other-courses',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const LearningPathsSelfStudyRoute = LearningPathsSelfStudyRouteImport.update({
+  id: '/learning-paths/self-study',
+  path: '/learning-paths/self-study',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VipCourseIndexRoute = VipCourseIndexRouteImport.update({
+  id: '/vip-course/',
+  path: '/vip-course/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VipCourseBenefitsRoute = VipCourseBenefitsRouteImport.update({
+  id: '/vip-course/benefits',
+  path: '/vip-course/benefits',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VipCourseQuestionsRoute = VipCourseQuestionsRouteImport.update({
+  id: '/vip-course/questions',
+  path: '/vip-course/questions',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VipCourseStudentsRoute = VipCourseStudentsRouteImport.update({
+  id: '/vip-course/students',
+  path: '/vip-course/students',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VipCourseWelcomeRoute = VipCourseWelcomeRouteImport.update({
+  id: '/vip-course/welcome',
+  path: '/vip-course/welcome',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/articles/$slug': typeof ArticlesSlugRoute
+  '/learning-paths/alpha-vip': typeof LearningPathsAlphaVipRoute
+  '/learning-paths/other-courses': typeof LearningPathsOtherCoursesRoute
+  '/learning-paths/self-study': typeof LearningPathsSelfStudyRoute
+  '/vip-course/benefits': typeof VipCourseBenefitsRoute
+  '/vip-course/questions': typeof VipCourseQuestionsRoute
+  '/vip-course/students': typeof VipCourseStudentsRoute
+  '/vip-course/welcome': typeof VipCourseWelcomeRoute
+  '/articles/': typeof ArticlesIndexRoute
+  '/learning-paths/': typeof LearningPathsIndexRoute
+  '/vip-course/': typeof VipCourseIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/articles/$slug': typeof ArticlesSlugRoute
+  '/learning-paths/alpha-vip': typeof LearningPathsAlphaVipRoute
+  '/learning-paths/other-courses': typeof LearningPathsOtherCoursesRoute
+  '/learning-paths/self-study': typeof LearningPathsSelfStudyRoute
+  '/vip-course/benefits': typeof VipCourseBenefitsRoute
+  '/vip-course/questions': typeof VipCourseQuestionsRoute
+  '/vip-course/students': typeof VipCourseStudentsRoute
+  '/vip-course/welcome': typeof VipCourseWelcomeRoute
+  '/articles': typeof ArticlesIndexRoute
+  '/learning-paths': typeof LearningPathsIndexRoute
+  '/vip-course': typeof VipCourseIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/articles/$slug': typeof ArticlesSlugRoute
+  '/learning-paths/alpha-vip': typeof LearningPathsAlphaVipRoute
+  '/learning-paths/other-courses': typeof LearningPathsOtherCoursesRoute
+  '/learning-paths/self-study': typeof LearningPathsSelfStudyRoute
+  '/vip-course/benefits': typeof VipCourseBenefitsRoute
+  '/vip-course/questions': typeof VipCourseQuestionsRoute
+  '/vip-course/students': typeof VipCourseStudentsRoute
+  '/vip-course/welcome': typeof VipCourseWelcomeRoute
+  '/articles/': typeof ArticlesIndexRoute
+  '/learning-paths/': typeof LearningPathsIndexRoute
+  '/vip-course/': typeof VipCourseIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/articles/$slug'
+    | '/learning-paths/alpha-vip'
+    | '/learning-paths/other-courses'
+    | '/learning-paths/self-study'
+    | '/vip-course/benefits'
+    | '/vip-course/questions'
+    | '/vip-course/students'
+    | '/vip-course/welcome'
+    | '/articles/'
+    | '/learning-paths/'
+    | '/vip-course/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/articles/$slug'
+    | '/learning-paths/alpha-vip'
+    | '/learning-paths/other-courses'
+    | '/learning-paths/self-study'
+    | '/vip-course/benefits'
+    | '/vip-course/questions'
+    | '/vip-course/students'
+    | '/vip-course/welcome'
+    | '/articles'
+    | '/learning-paths'
+    | '/vip-course'
+  id:
+    | '__root__'
+    | '/'
+    | '/articles/$slug'
+    | '/learning-paths/alpha-vip'
+    | '/learning-paths/other-courses'
+    | '/learning-paths/self-study'
+    | '/vip-course/benefits'
+    | '/vip-course/questions'
+    | '/vip-course/students'
+    | '/vip-course/welcome'
+    | '/articles/'
+    | '/learning-paths/'
+    | '/vip-course/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ArticlesSlugRoute: typeof ArticlesSlugRoute
+  LearningPathsAlphaVipRoute: typeof LearningPathsAlphaVipRoute
+  LearningPathsOtherCoursesRoute: typeof LearningPathsOtherCoursesRoute
+  LearningPathsSelfStudyRoute: typeof LearningPathsSelfStudyRoute
+  VipCourseBenefitsRoute: typeof VipCourseBenefitsRoute
+  VipCourseQuestionsRoute: typeof VipCourseQuestionsRoute
+  VipCourseStudentsRoute: typeof VipCourseStudentsRoute
+  VipCourseWelcomeRoute: typeof VipCourseWelcomeRoute
+  ArticlesIndexRoute: typeof ArticlesIndexRoute
+  LearningPathsIndexRoute: typeof LearningPathsIndexRoute
+  VipCourseIndexRoute: typeof VipCourseIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +196,99 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/articles/': {
+      id: '/articles/'
+      path: '/articles'
+      fullPath: '/articles/'
+      preLoaderRoute: typeof ArticlesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/articles/$slug': {
+      id: '/articles/$slug'
+      path: '/articles/$slug'
+      fullPath: '/articles/$slug'
+      preLoaderRoute: typeof ArticlesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/learning-paths/': {
+      id: '/learning-paths/'
+      path: '/learning-paths'
+      fullPath: '/learning-paths/'
+      preLoaderRoute: typeof LearningPathsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/learning-paths/alpha-vip': {
+      id: '/learning-paths/alpha-vip'
+      path: '/learning-paths/alpha-vip'
+      fullPath: '/learning-paths/alpha-vip'
+      preLoaderRoute: typeof LearningPathsAlphaVipRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/learning-paths/other-courses': {
+      id: '/learning-paths/other-courses'
+      path: '/learning-paths/other-courses'
+      fullPath: '/learning-paths/other-courses'
+      preLoaderRoute: typeof LearningPathsOtherCoursesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/learning-paths/self-study': {
+      id: '/learning-paths/self-study'
+      path: '/learning-paths/self-study'
+      fullPath: '/learning-paths/self-study'
+      preLoaderRoute: typeof LearningPathsSelfStudyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vip-course/': {
+      id: '/vip-course/'
+      path: '/vip-course'
+      fullPath: '/vip-course/'
+      preLoaderRoute: typeof VipCourseIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vip-course/benefits': {
+      id: '/vip-course/benefits'
+      path: '/vip-course/benefits'
+      fullPath: '/vip-course/benefits'
+      preLoaderRoute: typeof VipCourseBenefitsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vip-course/questions': {
+      id: '/vip-course/questions'
+      path: '/vip-course/questions'
+      fullPath: '/vip-course/questions'
+      preLoaderRoute: typeof VipCourseQuestionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vip-course/students': {
+      id: '/vip-course/students'
+      path: '/vip-course/students'
+      fullPath: '/vip-course/students'
+      preLoaderRoute: typeof VipCourseStudentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vip-course/welcome': {
+      id: '/vip-course/welcome'
+      path: '/vip-course/welcome'
+      fullPath: '/vip-course/welcome'
+      preLoaderRoute: typeof VipCourseWelcomeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ArticlesSlugRoute: ArticlesSlugRoute,
+  LearningPathsAlphaVipRoute: LearningPathsAlphaVipRoute,
+  LearningPathsOtherCoursesRoute: LearningPathsOtherCoursesRoute,
+  LearningPathsSelfStudyRoute: LearningPathsSelfStudyRoute,
+  VipCourseBenefitsRoute: VipCourseBenefitsRoute,
+  VipCourseQuestionsRoute: VipCourseQuestionsRoute,
+  VipCourseStudentsRoute: VipCourseStudentsRoute,
+  VipCourseWelcomeRoute: VipCourseWelcomeRoute,
+  ArticlesIndexRoute: ArticlesIndexRoute,
+  LearningPathsIndexRoute: LearningPathsIndexRoute,
+  VipCourseIndexRoute: VipCourseIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
